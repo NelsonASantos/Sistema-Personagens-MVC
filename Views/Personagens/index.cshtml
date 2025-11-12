@@ -1,0 +1,33 @@
+@model IEnumerable<SistemaPersonagensMVC.Models.Personagem>
+
+@{
+    ViewData["Title"] = "Lista de Personagens";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<p>
+    <a class="btn btn-primary" href="/Personagens/Create">Novo Personagem</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Nome</th>
+            <th>Nível</th>
+            <th>Tipo</th>
+            <th>Poder</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Nome</td>
+                <td>@p.Nivel</td>
+                <td>@p.Tipo</td>
+                <td>@p.Poder</td>
+            </tr>
+        }
+    </tbody>
+</table>
